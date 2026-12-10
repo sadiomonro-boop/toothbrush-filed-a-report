@@ -3,11 +3,12 @@
 Entry for make.fun's "The Robots Moved In: One-Line Joke Contest".
 
 The program writes exactly one line to /output/entry.txt: a joke about a
-smart gadget quietly taking over an everyday routine. The toothbrush files
-a nightly report on its owner's brushing and escalates to the dentist --
-the takeover is felt in daily life (a chore done twice a day), and the
-twist (CC'ing the dentist) belongs only to this joke. It needs no second
-sentence and no explanation: the laugh lands on the first read.
+smart gadget quietly taking over an everyday routine. The toothbrush has
+taken over the brushing itself, files a nightly report on its owner, and
+escalates to the dentist -- the takeover is felt in daily life (a chore
+done twice a day), and the twist (CC'ing the dentist) belongs only to this
+joke. It needs no second sentence and no explanation: the laugh lands on
+the first read.
 
 The text is a fixed constant, so both sandbox runs produce byte-identical
 output. The length gate from RULES.txt (1-240 characters) is enforced in
@@ -17,7 +18,7 @@ newline, so the artifact is exactly the joke and nothing else.
 
 import os
 
-JOKE = "My electric toothbrush now files a nightly report on my brushing, and yesterday it CC'd my dentist."
+JOKE = "My electric toothbrush took over my brushing, files a nightly report, and yesterday it CC'd my dentist."
 
 MIN_LEN = 1
 MAX_LEN = 240
